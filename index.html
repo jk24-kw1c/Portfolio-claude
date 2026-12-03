@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<!-- Zegt tegen de browser dat dit een HTML5-document is -->
+<html lang="nl">
+<head>
+  <!-- Zorgt dat speciale tekens (é, ë, €) goed worden getoond -->
+  <meta charset="UTF-8">
+
+  <script src="indexjs.js" defer></script>
+
+  <!-- Zorgt dat de site goed past op telefoon en tablet -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- Titel in het browsertabblad -->
+  <title>Mijn Portfolio!</title>
+
+  <!-- ============ BOOTSTRAP (optioneel) ============
+       Wil je Bootstrap gebruiken? Haal de commentaartekens weg
+       bij de regel hieronder. Laat hem BOVEN style.css staan,
+       zodat jouw eigen CSS Bootstrap kan overschrijven. -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+
+  <!-- Jouw eigen CSS (altijd ONDER Bootstrap) -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- ============ KOP: logo + menu ============ -->
+  <header class="site-header">
+    <!-- Logo of naam van de site -->
+    <a class="site-logo" href="index.html">Mijn website</a>
+
+    <!-- Navigatiemenu: de links staan naast elkaar met flexbox -->
+    <nav class="site-nav">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="#">Over mij</a></li>
+        <li><a href="#">Projecten</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ============ HOOFDDEEL ============ -->
+  <main class="site-main">
+
+    <!-- Hero: grote introductie bovenaan -->
+    <section class="hero">
+      <h1>Welkom op mijn website</h1>
+      <p>Hier komt een korte introductie. Pas deze tekst aan naar jezelf.</p>
+      <a class="knop" href="#">Bekijk mijn werk</a>
+    </section>
+
+    <!-- Inhoud: tekst links, zijkolom rechts (naast elkaar met flexbox) -->
+    <div class="inhoud">
+      <article class="inhoud-tekst">
+        <h2>burger</h2>
+        <p>Hier staat de hoofdtekst. Voeg zelf paragrafen, afbeeldingen of lijsten toe.</p>
+        <p>Op een smal scherm komt de zijkolom automatisch onder de tekst.</p>
+      </article>
+
+      <aside class="inhoud-zijkant">
+        <h2>Zijkolom</h2>
+        <p>Handig voor links, contactgegevens of extra info.</p>
+      </aside>
+    </div>
+
+    <!-- Blokken: drie vakken naast elkaar, gaan onder elkaar op een smal scherm -->
+    <section class="blokken">
+      <div class="blok">
+        <h3>Blok 1</h3>
+        <p>Korte tekst over iets.</p>
+      </div>
+      <div class="blok">
+        <h3>Blok 2</h3>
+        <p>Korte tekst over iets.</p>
+      </div>
+      <div class="blok">
+        <h3>Blok 3</h3>
+        <p>Korte tekst over iets.</p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ VOET ============ -->
+  <footer class="site-footer">
+    <p>&copy; 2026 Mijn naam</p>
+  </footer>
+
+  <!-- ============ BOOTSTRAP JAVASCRIPT (optioneel) ============
+       Alleen nodig voor dingen als een uitklapmenu of modal.
+       Haal de commentaartekens weg als je dit gebruikt. -->
+  <!--
+  <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.min.js"></script>
+  -->
+
+</body>
+</html>

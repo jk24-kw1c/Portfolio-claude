@@ -1,0 +1,133 @@
+/* ============ INSTELLINGEN ============
+   Pas hier kleuren en afstanden aan, dan verandert de hele site mee. */
+:root {
+  --kleur-tekst: #222222;
+  --kleur-achtergrond: #ffffff;
+  --kleur-accent: #2563eb;
+  --kleur-vlak: #f3f4f6;
+  --ruimte: 1rem;
+  --max-breedte: 1000px;
+}
+
+/* ============ BASIS ============ */
+
+/* Maakt breedtes voorspelbaar: padding en rand tellen mee in de breedte */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, Arial, sans-serif;
+  line-height: 1.6;
+  color: var(--kleur-tekst);
+  background: var(--kleur-achtergrond);
+
+  /* Flexbox: kop, hoofddeel en voet onder elkaar */
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh; /* minimaal even hoog als het scherm */
+}
+
+a {
+  color: var(--kleur-accent);
+}
+
+/* ============ KOP ============ */
+.site-header {
+  /* Flexbox: logo links, menu rechts */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap; /* op een smal scherm mag het menu naar de volgende regel */
+  gap: var(--ruimte);
+
+  padding: var(--ruimte) 2rem;
+  background: var(--kleur-vlak);
+}
+
+.site-logo {
+  font-weight: bold;
+  font-size: 1.25rem;
+  text-decoration: none;
+}
+
+/* Menu: de lijst-items naast elkaar */
+.site-nav ul {
+  display: flex;
+  gap: 1.5rem;
+  margin: 0;
+  padding: 0;
+  list-style: none; /* haalt de bolletjes weg */
+}
+
+/* ============ HOOFDDEEL ============ */
+.site-main {
+  flex: 1; /* neemt alle vrije ruimte: duwt de voet naar onderen */
+
+  /* Flexbox: secties onder elkaar, met ruimte ertussen */
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+
+  width: 100%;
+  max-width: var(--max-breedte);
+  margin: 0 auto; /* centreert het hoofddeel */
+  padding: 2rem var(--ruimte);
+}
+
+/* Hero */
+.hero {
+  padding: 3rem 1rem;
+  text-align: center;
+  background: var(--kleur-vlak);
+}
+
+.knop {
+  display: inline-block;
+  padding: 0.6rem 1.2rem;
+  color: #ffffff;
+  background: var(--kleur-accent);
+  text-decoration: none;
+}
+
+/* ============ INHOUD + ZIJKOLOM ============ */
+.inhoud {
+  display: flex;
+  flex-wrap: wrap; /* smal scherm: zijkolom komt onder de tekst */
+  gap: 2rem;
+}
+
+.inhoud-tekst {
+  flex: 1 1 400px; /* groeit, krimpt, begint op 400px breed */
+}
+
+.inhoud-zijkant {
+  flex: 0 1 250px; /* groeit niet, begint op 250px breed */
+  padding: var(--ruimte);
+  background: var(--kleur-vlak);
+}
+
+/* ============ BLOKKEN ============ */
+.blokken {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--ruimte);
+}
+
+.blok {
+  flex: 1 1 200px; /* alle blokken even breed, vallen onder elkaar als het te smal wordt */
+  padding: var(--ruimte);
+  border: 1px solid #d1d5db;
+}
+
+/* ============ VOET ============ */
+.site-footer {
+  padding: var(--ruimte);
+  text-align: center;
+  background: var(--kleur-vlak);
+}
+
+.site-footer p {
+  margin: 0;
+}
